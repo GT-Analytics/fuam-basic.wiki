@@ -19,7 +19,7 @@ _"From a logical perspective, all tabular objects form a tree, the root of which
 
 In FUAM Basic and Plus, Analytical Pathways are predefined diagnostic steps, which help Users in common troubleshooting scenarios, which saves time and increase transparency. 
 
-### TMMDA can be used for the following Analytical Pathways:
+### Analytical Pathways with TMMDA:
 
 The **"Refresh to Details"** Analytical Pathway is scenario, where a semantic model cause a long refresh duration.
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/analytical_pathway_assets/ap_sm_refresh_to_details.png)
