@@ -19,3 +19,24 @@ Because the scanner API has a limit of 500 requests a 100 workspaces an hour, in
 ## Capacity Refreshables Error Handling
 The capacity refreshables API returns some duplicates in certain cases, which needs to be dropped. Additionaly end dates with value of 0001-01-01 need to be filtered out, because Delta Parquet is not able to store it. This value can be returned from the API in case a refresh has not been ran, yet.
 
+## Historisation
+In order to keep the historic data, all raw files extracted from the different source APIs in FUAM will be stored in the Files section of FUAM_Lakehouse. This gives us the possibility to enhance future solutions with data we might not have extracted into the delta tables right now. Before the current version this was not harmonized.
+All files are put into the following structure:
+Files
+- History
+  - Topic <- This can have multiple levels (e.g. Gateway Logs)
+    - Year
+      - Month
+        - Day
+
+Here is an example of the folder structure for Active Items:
+
+![image](https://github.com/user-attachments/assets/790eba5a-d831-4c76-a31b-dba2076f3c39)
+
+For specific cases like the extraction of activities, there is a daily folder under the day folder. In this case the Year/Month/Day folder structure shows the day of requesting and the daily folder is for each historic day that has been extracted.
+In case you still have historic files in the old folder structure, you can manually move them into the right folders, if you want to keep them.
+
+## Move of Silver Tables
+The silver tables have been moved from FUAM_Lakehouse to a FUAM_Staging_Lakehouse in order to have a better visibility of the productive tables. In case you have existing silver tables (identified by suffix _silver) in FUAM_Lakehouse, you can delete them, since they don't hold any historic data
+
+
