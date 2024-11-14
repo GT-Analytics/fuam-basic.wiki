@@ -39,4 +39,11 @@ In case you still have historic files in the old folder structure, you can manua
 ## Move of Silver Tables
 The silver tables have been moved from FUAM_Lakehouse to a FUAM_Staging_Lakehouse in order to have a better visibility of the productive tables. In case you have existing silver tables (identified by suffix _silver) in FUAM_Lakehouse, you can delete them, since they don't hold any historic data
 
+## FUAM Gateway Monitoring
+See: [FUAM-Gateway-Monitoring Wiki Page](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-Gateway-Monitoring)
 
+## FUAM SQL Endpoint Monitoring
+See: [FUAM-SQL-Endpoint-Monitoring Wiki Page](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-SQL-Endpoint-Monitoring)
+
+## TMMDA for FUAM
+See: [TMMDA for FUAM Wiki Page](https://github.com/GT-Analytics/fuam-basic/wiki/TMMDA-for-FUAM)
