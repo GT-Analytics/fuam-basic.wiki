@@ -1,4 +1,4 @@
-The following bugs have been fixed in version 1.1:
+The following changes have been done in version 1.1:
 
 ## Service Principal Usage for Inventory data
 Since the extraction of the inventory data through the Scanner API is done in a notebook in order to enable a parallelisation of the extraction, in the last version the users identity was used in the Sempy Libary to extract the data. This lead to errors for users, who don't have Fabric admin permission. In order to enable an extraction via Service Principal, the possibility has been added to use a key vault to store the service principal authorization credentials. For this the user needs to create a key vault with the following secrets:
