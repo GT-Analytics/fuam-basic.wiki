@@ -47,3 +47,6 @@ See: [FUAM-SQL-Endpoint-Monitoring Wiki Page](https://github.com/GT-Analytics/fu
 
 ## TMMDA for FUAM
 See: [TMMDA for FUAM Wiki Page](https://github.com/GT-Analytics/fuam-basic/wiki/TMMDA-for-FUAM)
+
+## Upper Case IDs in Activities
+To be able to join the activities with the other tables, specific IDs have been put to Upper Case. For existing data there will be a migration notebook, which can be executed once and does this transformation
