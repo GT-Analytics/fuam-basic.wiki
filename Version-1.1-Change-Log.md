@@ -50,3 +50,6 @@ See: [TMMDA for FUAM Wiki Page](https://github.com/GT-Analytics/fuam-basic/wiki/
 
 ## Upper Case IDs in Activities
 To be able to join the activities with the other tables, specific IDs have been put to Upper Case. For existing data there will be a migration notebook, which can be executed once and does this transformation
+
+## Updated Merge Logic on Tables Active_Items, Capacities & Workspaces
+The merge logic towards the gold layer did not handle the deletion of objects correctly. In order to also have deleted items still available a field "fuam_deleted" has been added to indicate, that an item has been deleted
