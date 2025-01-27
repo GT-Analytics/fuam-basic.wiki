@@ -46,7 +46,7 @@ In case of an error, you'll be able to run the notebook again. It has an update 
 
 
 ### 5. Run the 'Generate_Static_Tables' notebook
-- This notebook has to be executed only one time for this release. It generates two static tables, which are improving the report experience
+- This notebook has to be executed only one time for this release. (It generates two static tables, which are improving the report experience)
 
 ### 6. Run extraction pipeline
 
