@@ -2,13 +2,13 @@
 
 This report is designed to help users understand the behavior of On-Prem Data Gateways, identify potential bottlenecks, tracking query lifecycles.
 
-#### Prerequisites for ad-hoc report 'FUAM_Gateway_Monitoring_From_Files_Report'
+#### Prerequisites
+
+For ad-hoc report 'FUAM_Gateway_Monitoring_From_Files_Report'
 - Access to the storage, where the Gateway Service writes the log files
 - 'Additional Logging' on the Gateway service is recommended, but not required to use this module of FUAM
 
-
-#### Prerequisites for report 'FUAM_Gateway_Monitoring_From_Lakehouse_Report' with continous data ingestion
-
+For report 'FUAM_Gateway_Monitoring_From_Lakehouse_Report' with continous data ingestion
 - The Powershell scripts from Edgar Cotte needs to be configured (https://github.com/ecotte/rt-gateway-log/tree/main/PowerShell%20Script)
 - The data has to be stored in FUAM Lakehouse files
 
