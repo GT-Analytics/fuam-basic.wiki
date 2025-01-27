@@ -22,11 +22,18 @@ Download three files
 - Reattach the FUAM_Lakehouse to this notebook ('Remove all' then 'Add Lakehouse')
 - Run the script one time
 
+### 3. Upload deployment_file.json
+
+- Create a new workspace "FUAM Basic" (Name Can be changed), which is backed by a P or F-capacity
+- Navigate to the Lakehouse called "FUAM_Config_Lakehouse"
+- Within the files section, navigate to the subfolder named "deployment"
+- Upload and overwrite the file "deployment_file.json" to the "deployment" folder
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/fuam_basic_add_deployment_file.png)
 
 
-### 3. Import & Run Notebook
+### 4. Import & Run Notebook
 
-- Import/Overwrite the notebook "deploy_fuam_basic.ipynb" into the workspace
+- Import and overwrite the notebook "deploy_fuam_basic.ipynb" into the workspace
 - Open the notebook and adjust the following variables with the connection IDs
   - conn_pbi_service_api_admin
   - conn_fabric_service_api_admin
@@ -34,7 +41,7 @@ Download three files
 
 In case of an error, you'll be able to run the notebook again. It has an update mechansim, which will handle an update
 
-### 4. (OPTIONAL) Create Key Vault and Secrets
+### 5. (OPTIONAL) Create Key Vault and Secrets
 - Since the extraction of scanner api data is implemented in the notebook "01_Transfer_Incremental_Inventory_Unit" it can not use the created connections.
 - By default the script uses the notebooks owner identity, when executed through a pipeline. In case you want to use a service principal instead, you need to create a Key Vault on Azure side to store the Service Principals credentials
 - Creation of Key Vault
@@ -45,10 +52,10 @@ In case of an error, you'll be able to run the notebook again. It has an update 
   - In case you can not allow public access from all networks, you need to configure a managed private endpoint from the FUAM Workspace (https://learn.microsoft.com/en-us/fabric/security/security-managed-private-endpoints-create). This has an influence on the performance of notebooks, since starter pool can not be used anymore
 
 
-### 5. Run the 'Generate_Static_Tables' notebook
+### 6. Run the 'Generate_Static_Tables' notebook
 - This notebook has to be executed only one time for this release. (It generates two static tables, which are improving the report experience)
 
-### 6. Run extraction pipeline
+### 7. Run extraction pipeline
 
 - Go to workspace and do a browser refresh
 - Open pipeline "Load_Basic_Package_Sequentially_E2E"
@@ -60,11 +67,11 @@ In case of an error, you'll be able to run the notebook again. It has an update 
   -  display_data: Mainly used for debugging. Shows outputs in notebooks
   -  keyvault: Optional, in case you configured a key vault, enter the key vaults name. Otherwise just supply a dummy value. In that case the notebook will use the Notebooks owners identity
  
-### 7. Refresh the semantic models
+### 8. Refresh the semantic models
 - In some cases it is necessary to refresh the semantic models one time after the deployment because of the Direct Lake usage before using the reports
 - In case of an refresh error see "Remarks" section
 
-### 8. (OPTIONAL) Remove unneeded semantic models:
+### 9. (OPTIONAL) Remove unneeded semantic models:
 - FUAM_Activities_SM
 - FUAM_Capacity_Refreshables_SM
 
