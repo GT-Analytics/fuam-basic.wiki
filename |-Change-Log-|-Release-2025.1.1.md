@@ -53,3 +53,19 @@ To be able to join the activities with the other tables, specific IDs have been 
 
 ## Updated Merge Logic on Tables Active_Items, Capacities & Workspaces
 The merge logic towards the gold layer did not handle the deletion of objects correctly. In order to also have deleted items still available a field "fuam_deleted" has been added to indicate, that an item has been deleted
+
+## Added capacity_regions to fix capacity location issue on map
+Run the following notebook once after deployment: 'Generate_Static_Tables'
+
+## Report content
+Refactored and enhanced the Power BI report based on your feedbacks
+
+## Report colors
+Enhanced Power BI report color palette for better readability
+
+## Persisting 'Capacity Refreshables' data
+Fixed an issue in the '01_Transfer_Capacity_Refreshables_Unit' notebook. Now, the data will be populated over time
+
+
+## Added new pipele to get 'Git connections' data
+The main orchestration pipeline contains now the 'Load_Git_Connections_E2E' step
