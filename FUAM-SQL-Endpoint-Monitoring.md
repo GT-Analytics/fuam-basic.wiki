@@ -8,7 +8,7 @@ Link: https://learn.microsoft.com/en-us/fabric/data-warehouse/sql-analytics-endp
 ## Analytical Pathways in FUAM
 In FUAM Basic and Plus, Analytical Pathways are predefined diagnostic steps, which help Users in common troubleshooting scenarios, which saves time and increase transparency.
 
-### Analytical Pathways with SQL analytics endpoint analyzer:
+### Recommended scenario
 
 The "How is the SQL analytics endpoint of a Lakehouse/Warehouse used?" Analytical Pathway is scenario, where you can monitor the endpoints in case, when those are utilizing an unexpected high CU utilization.
 
@@ -47,6 +47,7 @@ Step 12) Explore the report to get insights about the queries
 
 ## Report screenshots
 
+**Info:** Every report page have a "Time Units" slicers. This slicers will show time/duration related measures in the right time units.
 
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/sqlea_assets/SQLEA_completed_requests.png)
 
