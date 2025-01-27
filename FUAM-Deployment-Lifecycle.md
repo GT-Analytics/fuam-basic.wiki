@@ -9,16 +9,17 @@ In case you made custom changes to the pipelines, notebooks, semantic models, re
 ------------------------
 ### 1. Download Files
 
-Download the two files 
-- deployment_file.json : Contains all definitions for FUAM Artifacts and will be used by the Fabric Notebook
-- deploy_fuam_basic.ipynb : Creates all artifacts within the Fabric FUAM workspace
-to your local client.
-- migrate_structure_from_first_release_to_2025.1.1.ipynb
+Download three files 
+|Name           |Purpose                          |
+|----------------|-------------------------------|
+|deployment_file.json |Contains all definitions for FUAM Artifacts and will be used by the Fabric Notebook|
+|deploy_fuam_basic.ipynb          |Creates all artifacts within the Fabric FUAM workspace to your local client|
+|migrate_structure_from_first_release_to_2025.1.1.ipynb|will refactor the file structure in FUAM_Lakehouse, it deletes the silver tables, which have been moved to FUAM_Staging_Lakehouse and updates the activityIds to upper case|
+
 
 ### 2. Upload & Run the migration notebook
 - Upload the **migrate_structure_from_first_release_to_2025.1.1** notebook via the Data Engineering experience to FUAM workspace
-- Run the script one time. 
-   - (This notebook will refactor the file structure in FUAM_Lakehouse, it deletes the silver tables, which have been moved to FUAM_Staging_Lakehouse and updates the activityIds to upper case)
+- Run the script one time
 
 
 
@@ -32,7 +33,7 @@ to your local client.
 
 In case of an error, you'll be able to run the notebook again. It has an update mechansim, which will handle an update
 
-### 4. OPTIONAL Create Key Vault and Secrets
+### 4. (OPTIONAL) Create Key Vault and Secrets
 - Since the extraction of scanner api data is implemented in the notebook "01_Transfer_Incremental_Inventory_Unit" it can not use the created connections.
 - By default the script uses the notebooks owner identity, when executed through a pipeline. In case you want to use a service principal instead, you need to create a Key Vault on Azure side to store the Service Principals credentials
 - Creation of Key Vault
@@ -58,6 +59,17 @@ In case of an error, you'll be able to run the notebook again. It has an update 
   -  display_data: Mainly used for debugging. Shows outputs in notebooks
   -  keyvault: Optional, in case you configured a key vault, enter the key vaults name. Otherwise just supply a dummy value. In that case the notebook will use the Notebooks owners identity
  
-### 8. Refresh the semantic models
+### 7. Refresh the semantic models
 - In some cases it is necessary to refresh the semantic models one time after the deployment because of the Direct Lake usage before using the reports
 - In case of an refresh error see "Remarks" section
+
+### 8. (OPTIONAL) Remove unneeded semantic models:
+- FUAM_Activities_SM
+- FUAM_Capacity_Refreshables_SM
+
+**Info:** All three out-of-the-box reports are connected now to the main semantic model
+
+
+## Congrats!
+You are using a much more mature version of FUAM Basic!
+
