@@ -17,8 +17,9 @@ Download three files
 |migrate_structure_from_first_release_to_2025.1.1.ipynb|will refactor the file structure in FUAM_Lakehouse, it deletes the silver tables, which have been moved to FUAM_Staging_Lakehouse and updates the activityIds to upper case|
 
 
-### 2. Upload & Run the migration notebook
+### 2. Upload, Configure and Run the migration notebook
 - Upload the **migrate_structure_from_first_release_to_2025.1.1** notebook via the Data Engineering experience to FUAM workspace
+- Reattach the FUAM_Lakehouse to this notebook ('Remove all' then 'Add Lakehouse')
 - Run the script one time
 
 
