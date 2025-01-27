@@ -1,7 +1,7 @@
 # Updating FUAM
 (from Release 1.0.0 to 2025.1.1)
 
-## BEFORE YOU UPDATING:
+## BEFORE YOU UPDATE:
 This upgrade will overwrite all the items, which have been delivered by FUAM Basic based on the Item name.
 
 In case you made custom changes to the pipelines, notebooks, semantic models, reports, please **make a save copy of them** or **rename your customized items**
