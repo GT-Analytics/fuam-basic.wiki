@@ -14,7 +14,7 @@ The "How is the SQL analytics endpoint of a Lakehouse/Warehouse used?" Analytica
 
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/analytical_pathway_assets/ap_high_cu_sql_analytics_endpoint.png)
 
-### Situation:
+### Use case
 Let's assume, you have identified a Lakehouse/Warehouse (with the operation name "SQL Endpoint Query", which have a high CU utilization within the **Fabric Capacity Metric App**.
 
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/analytical_pathway_assets/ap_high_cu_sql_analytics_endpoint_situation_1.png)
