@@ -23,9 +23,9 @@ Download the three files from our repository:
 
 ### 2. Upload, configure and run the migration notebook
 - Upload the **'Migrate_structure_from_first_release_to_2025.1.1.ipynb'** notebook via the 'Fabric' experience within the FUAM workspace
-- Reattach the FUAM_Lakehouse to this notebook ('Remove all' then 'Add Lakehouse' -> 'Existing Lakehouse without Schema')
-- Run the script one time
-
+- Attach the FUAM_Lakehouse to this notebook ('Remove all' then 'Add Lakehouse' -> 'Existing Lakehouse without Schema')
+- Run the script
+- Done
 
 ### 3. Upload deployment_file.json
 - Navigate to the Lakehouse called **'FUAM_Config_Lakehouse'**
