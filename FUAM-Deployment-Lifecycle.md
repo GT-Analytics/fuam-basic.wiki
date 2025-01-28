@@ -54,11 +54,7 @@ In case of an error, you'll be able to run the notebook again. It has an update 
   - Authorize the owner of the notebook to be able to read the secrets (e.g. role Key Vault Secrets User)
   - In case you can not allow public access from all networks, you need to configure a managed private endpoint from the FUAM Workspace (https://learn.microsoft.com/en-us/fabric/security/security-managed-private-endpoints-create). This has an influence on the performance of notebooks, since starter pool can not be used anymore
 
-
-### 6. Run the 'Generate_Static_Tables' notebook
-- This notebook has to be executed only one time for this release. (It generates two static tables, which are improving the report experience)
-
-### 7. Run extraction pipeline
+### 6. Run extraction pipeline
 
 - Go to workspace and do a browser refresh
 - Open pipeline "Load_Basic_Package_Sequentially_E2E"
@@ -71,13 +67,13 @@ In case of an error, you'll be able to run the notebook again. It has an update 
   -  keyvault: Optional, in case you configured a key vault, enter the key vaults name. Otherwise just supply a dummy value. In that case the notebook will use the Notebooks owners identity
  
 
-### 8. Remove old semantic models:
+### 7. Remove old semantic models:
 - FUAM_Activities_SM
 - FUAM_Capacity_Refreshables_SM
 
 **Info:** All three out-of-the-box reports are connected now to the main semantic model
 
-### 9. Refresh the semantic model 'FUAM_Basic_PBI_Overview_SM'
+### 8. Refresh the semantic model 'FUAM_Basic_PBI_Overview_SM'
 - In some cases it is necessary to refresh the semantic models one time after the deployment because of the Direct Lake usage before using the reports
 - In case of an refresh error see "Remarks" section
 
