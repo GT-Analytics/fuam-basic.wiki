@@ -1,6 +1,10 @@
 # Updating FUAM
 (from Release 1.0.0 to 2025.1.1)
 
+Since the initial release we got amazing feedbacks from you, which we have implemented.
+
+Normally the update works much easier, however this release contains structural changes, which makes FUAM more mature.
+
 ## BEFORE YOU UPDATE:
 This upgrade will overwrite all the items, which have been delivered by FUAM Basic based on the Item name.
 
@@ -9,7 +13,7 @@ In case you made custom changes to the pipelines, notebooks, semantic models, re
 ------------------------
 ### 1. Download Files
 
-Download three files 
+Download the three files from our repository: 
 |Name           |Purpose                          |
 |----------------|-------------------------------|
 |deployment_file.json |Contains all definitions for FUAM Artifacts and will be used by the Fabric Notebook|
@@ -17,27 +21,26 @@ Download three files
 |migrate_structure_from_first_release_to_2025.1.1.ipynb|will refactor the file structure in FUAM_Lakehouse, it deletes the silver tables, which have been moved to FUAM_Staging_Lakehouse and updates the activityIds to upper case|
 
 
-### 2. Upload, Configure and Run the migration notebook
-- Upload the **migrate_structure_from_first_release_to_2025.1.1** notebook via the Data Engineering experience to FUAM workspace
-- Reattach the FUAM_Lakehouse to this notebook ('Remove all' then 'Add Lakehouse')
+### 2. Upload, configure and run the migration notebook
+- Upload the **'Migrate_structure_from_first_release_to_2025.1.1.ipynb'** notebook via the 'Fabric' experience within the FUAM workspace
+- Reattach the FUAM_Lakehouse to this notebook ('Remove all' then 'Add Lakehouse' -> 'Existing Lakehouse without Schema')
 - Run the script one time
 
-### 3. Upload deployment_file.json
 
-- Create a new workspace "FUAM Basic" (Name Can be changed), which is backed by a P or F-capacity
-- Navigate to the Lakehouse called "FUAM_Config_Lakehouse"
-- Within the files section, navigate to the subfolder named "deployment"
-- Upload and overwrite the file "deployment_file.json" to the "deployment" folder
+### 3. Upload deployment_file.json
+- Navigate to the Lakehouse called **'FUAM_Config_Lakehouse'**
+- Within the files section, navigate to the subfolder named **'deployment'**
+- Upload and overwrite the file "deployment_file.json" to the **'deployment'** folder (The current file is around 14MB)
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/fuam_basic_add_deployment_file.png)
 
 
-### 4. Import & Run Notebook
-
-- Import and overwrite the notebook "deploy_fuam_basic.ipynb" into the workspace
-- Open the notebook and adjust the following variables with the connection IDs
-  - conn_pbi_service_api_admin
-  - conn_fabric_service_api_admin
--  Press "Run All" to execute the deployment of the FUAM artifacts
+### 4. Delete old Deployment Notebook and import new version
+  - Delete the old **'Deploy_FUAM_Basic'** Notebok from your FUAM Workspace
+  - Upload the **'Deploy_FUAM_Basic.ipynb'** notebook via the Fabric experience to FUAM workspace, which you have recently downloaded from Github
+  - Open the notebook and adjust the following variables with the connection IDs:
+>   - conn_pbi_service_api_admin
+>   - conn_fabric_service_api_admin
+  -  Press **'Run All'** to execute the deployment of the FUAM artifacts
 
 In case of an error, you'll be able to run the notebook again. It has an update mechansim, which will handle an update
 
@@ -67,15 +70,18 @@ In case of an error, you'll be able to run the notebook again. It has an update 
   -  display_data: Mainly used for debugging. Shows outputs in notebooks
   -  keyvault: Optional, in case you configured a key vault, enter the key vaults name. Otherwise just supply a dummy value. In that case the notebook will use the Notebooks owners identity
  
-### 8. Refresh the semantic models
-- In some cases it is necessary to refresh the semantic models one time after the deployment because of the Direct Lake usage before using the reports
-- In case of an refresh error see "Remarks" section
 
-### 9. (OPTIONAL) Remove unneeded semantic models:
+### 8. Remove old semantic models:
 - FUAM_Activities_SM
 - FUAM_Capacity_Refreshables_SM
 
 **Info:** All three out-of-the-box reports are connected now to the main semantic model
+
+### 9. Refresh the semantic model 'FUAM_Basic_PBI_Overview_SM'
+- In some cases it is necessary to refresh the semantic models one time after the deployment because of the Direct Lake usage before using the reports
+- In case of an refresh error see "Remarks" section
+
+
 
 
 ## Congrats!
