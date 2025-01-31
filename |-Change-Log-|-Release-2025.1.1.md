@@ -69,3 +69,6 @@ Fixed an issue in the '01_Transfer_Capacity_Refreshables_Unit' notebook. Now, th
 
 ## Added new pipele to get 'Git connections' data
 The main orchestration pipeline contains now the 'Load_Git_Connections_E2E' step
+
+## Table creation during Deployment
+To make sure all tables are existent for reporting even if some items are not available on the tenant, non existant tables will be created during deployment
