@@ -72,3 +72,6 @@ The main orchestration pipeline contains now the 'Load_Git_Connections_E2E' step
 
 ## Table creation during Deployment
 To make sure all tables are existent for reporting even if some items are not available on the tenant, non existant tables will be created during deployment
+
+## Error handling in case of empty data
+In specific notebooks a mechanism was added to ensure the notebook does not fail in case of empty data from the API. This is especially important for item types which are not always available on tenants
