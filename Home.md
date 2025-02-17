@@ -21,7 +21,7 @@
 ## Main Reports
 [FUAM Reports](https://github.com/GT-Analytics/fuam-basic/tree/main?tab=readme-ov-file#fuam-reporting)
 
-## Additional Reports for Fabric Monitoring
+## Additional Reports
 
 [TMMDA - Semantic Model Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/TMMDA-for-FUAM)
 
