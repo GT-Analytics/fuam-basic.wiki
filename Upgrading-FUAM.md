@@ -1,5 +1,6 @@
-# Updating FUAM
-(from Release 1.0.0 to 2025.1.1)
+# Upgrading FUAM
+
+## from Release 1.0.0 to 2025.1.1
 
 Since the initial release we got amazing feedbacks from you, which we have implemented.
 
