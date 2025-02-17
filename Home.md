@@ -11,7 +11,7 @@
 
 [Initial Deployment](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Initial-Deployment)
 
-[Upgrading FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-Deployment-Lifecycle)
+[Upgrading FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Upgrading-FUAM)
 
 ## Architecture
 [Overview](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture)
