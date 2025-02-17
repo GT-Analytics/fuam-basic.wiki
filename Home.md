@@ -6,11 +6,11 @@
 [Youtube Video](https://www.youtube.com/watch?v=Ai71Xzr_2Ds&t=9s)
 
 
-## Getting Started
+## Getting Started & Lifecycle
 
-[Initial FUAM Deployment](https://github.com/GT-Analytics/fuam-basic?tab=readme-ov-file#initial-deployment-of-fuam-basic)
+[Initial Deployment](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Initial-Deployment)
 
-[Updating FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-Deployment-Lifecycle)
+[Upgrading FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-Deployment-Lifecycle)
 
 ## Main Reports
 [FUAM Reports](https://github.com/GT-Analytics/fuam-basic/tree/main?tab=readme-ov-file#fuam-reporting)
