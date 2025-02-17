@@ -1,3 +1,4 @@
+
 <br> <p align="center">
   <img height="165" src="https://github.com/GT-Analytics/fuam-basic/blob/main/assets/fuam_text_logo.png">
 </p>
@@ -8,7 +9,7 @@
 
 ## Getting Started & Lifecycle
 
-[Initial Deployment](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Initial-Deployment)
+### [Initial Deployment](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Initial-Deployment)
 
 [Upgrading FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-Deployment-Lifecycle)
 
