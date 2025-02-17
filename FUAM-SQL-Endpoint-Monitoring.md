@@ -12,12 +12,12 @@ In FUAM Basic and Plus, Analytical Pathways are predefined diagnostic steps, whi
 
 The "How is the SQL analytics endpoint of a Lakehouse/Warehouse used?" Analytical Pathway is scenario, where you can monitor the endpoints in case, when those are utilizing an unexpected high CU utilization.
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/analytical_pathway_assets/ap_high_cu_sql_analytics_endpoint.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/analytical_pathway_assets/ap_high_cu_sql_analytics_endpoint.png)
 
 ### Use case
 Let's assume, you have identified a Lakehouse/Warehouse (with the operation name "SQL Endpoint Query", which have a high CU utilization within the **Fabric Capacity Metric App**.
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/analytical_pathway_assets/ap_high_cu_sql_analytics_endpoint_situation_1.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/analytical_pathway_assets/ap_high_cu_sql_analytics_endpoint_situation_1.png)
 
 Link to Fabric Operations: https://learn.microsoft.com/en-us/fabric/enterprise/fabric-operations#data-warehouse
 
@@ -49,13 +49,13 @@ Step 12) Explore the report to get insights about the queries
 
 **Info:** Every report page have a "Time Units" slicers. This slicers will show time/duration related measures in the right time units.
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/sqlea_assets/SQLEA_completed_requests.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/sqlea_assets/SQLEA_completed_requests.png)
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/sqlea_assets/SQLEA_frequently_run_queries.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/sqlea_assets/SQLEA_frequently_run_queries.png)
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/sqlea_assets/SQLEA_long_running_queries.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/sqlea_assets/SQLEA_long_running_queries.png)
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/dev/assets/sqlea_assets/SQLEA_direct_queries.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/sqlea_assets/SQLEA_direct_queries.png)
 
 
 
