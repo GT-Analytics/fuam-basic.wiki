@@ -16,7 +16,7 @@
 ## Architecture
 [Overview](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture)
 
-[FUAM Lakehouse](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture:-Lakehouse-Lineage)
+[FUAM Lakehouse](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture:-Lakehouse)
 
 ## Main Reports
 [FUAM Reports](https://github.com/GT-Analytics/fuam-basic/tree/main?tab=readme-ov-file#fuam-reporting)
