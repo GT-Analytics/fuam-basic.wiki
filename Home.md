@@ -35,3 +35,7 @@ Engine level:
 - [TMMDA - Semantic Model Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-TMMDA-for-FUAM)
 
 - [FUAM SQL Analytics Endpoint Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-SQL-Endpoint-Monitoring)
+
+
+## Remarks
+[Remarks & Limitations](https://github.com/GT-Analytics/fuam-basic/wiki/Remarks)
