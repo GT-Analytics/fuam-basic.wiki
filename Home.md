@@ -9,9 +9,14 @@
 
 ## Getting Started & Lifecycle
 
-### [Initial Deployment](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Initial-Deployment)
+[Initial Deployment](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Initial-Deployment)
 
 [Upgrading FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-Deployment-Lifecycle)
+
+## Architecture
+[Overview](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture:-Overview)
+
+[FUAM Lakehouse](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture:-Lakehouse-Lineage)
 
 ## Main Reports
 [FUAM Reports](https://github.com/GT-Analytics/fuam-basic/tree/main?tab=readme-ov-file#fuam-reporting)
