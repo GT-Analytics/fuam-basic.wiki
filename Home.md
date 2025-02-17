@@ -23,10 +23,10 @@
 
 ## Additional Reports
 
-[TMMDA - Semantic Model Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/TMMDA-for-FUAM)
+[TMMDA - Semantic Model Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-TMMDA-for-FUAM)
 
-[FUAM Gateway Monitoring](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-Gateway-Monitoring)
+[FUAM Gateway Monitoring](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-FUAM-Gateway-Monitoring)
 
-[FUAM SQL Analytics Endpoint Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/FUAM-SQL-Endpoint-Monitoring)
+[FUAM SQL Analytics Endpoint Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-SQL-Endpoint-Monitoring)
 
 [Workspace Monitoring (not included in FUAM)](https://github.com/microsoft/fabric-toolbox/tree/main/monitoring/workspace-monitoring-dashboards)
