@@ -2,10 +2,9 @@
   <img height="165" src="https://github.com/GT-Analytics/fuam-basic/blob/main/assets/fuam_text_logo.png">
 </p>
 
-# Welcome to FUAM-Wiki
-
-## FUAM Video
+## What is FUAM?
 [Youtube Video](https://www.youtube.com/watch?v=Ai71Xzr_2Ds&t=9s)
+
 
 ## Getting Started
 
