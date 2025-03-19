@@ -23,11 +23,11 @@ Let's assume, you have identified a Lakehouse/Warehouse (with the operation name
 
 Link to Fabric Operations: https://learn.microsoft.com/en-us/fabric/enterprise/fabric-operations#data-warehouse
 
-### How to configure report
+## How to configure report
 
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/sqlea_assets/SQLEA_screenshot_0.png)
 
-# Report screenshots
+## Report screenshots
 
 **Info:** Every report page have "Data Unit" and "Time Unit" filters on the filter pane. These values will show time/duration and data size related measures in the selected units.
 
