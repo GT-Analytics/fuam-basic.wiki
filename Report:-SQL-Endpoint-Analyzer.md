@@ -29,7 +29,7 @@ Link to Fabric Operations: https://learn.microsoft.com/en-us/fabric/enterprise/f
 
 # Report screenshots
 
-**Info:** Every report page have a "Time Units" slicers. This slicers will show time/duration related measures in the right time units.
+**Info:** Every report page have "Data Unit" and "Time Unit" filters on the filter pane. These values will show time/duration and data size related measures in the selected units.
 
 
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/sqlea_assets/SQLEA_screenshot_1.png)
