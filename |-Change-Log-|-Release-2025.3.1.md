@@ -11,10 +11,13 @@ With the new process, it is easier to deploy or update FUAM Basic. Please downlo
 - FUAM_SQL_Endpoint_Analyzer_Report
 
 ### Reporting 
-- Updated Home Report page
-- Enhanced columns on filter pane
+- Updated 'Home' report page
+- Enhanced filter pane with new/renamed columns
 - Visual fixes
 - Added description to each report page
+- Enhanced 'Report Usage' report page
+- Added user type mapping to visual on 'Users' report page
+- Redesigned 'Refreshables' report page with bigger heatmap
 
 
 ----------------------
