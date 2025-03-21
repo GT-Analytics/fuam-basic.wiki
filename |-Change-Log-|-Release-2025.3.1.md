@@ -3,6 +3,13 @@
 ### Redesigned deployment process
 With the new process, it is easier to deploy or update FUAM Basic. Please download the newest deployment notebook before deployment/update.
 
+### Redesigned and renamed engine level analyzer reports and its semantic models
+- FUAM_Semantic_Model_Meta_Data_Analyzer_Report
+- FUAM_Semantic_Model_Meta_Data_Analyzer_SM
+
+- FUAM_SQL_Endpoint_Analyzer_SM
+- FUAM_SQL_Endpoint_Analyzer_Report
+
 ### Updated Home Report page
 
 ### Enhanced filter pane
