@@ -1,14 +1,50 @@
 # Release 2025.3.1 - FUAM Basic
-## Enhancements:
-### Redesigned deployment process
-With the new process, it is easier to deploy or update FUAM Basic. Please download the newest deployment notebook before deployment/update.
 
-### Redesigned and renamed engine level analyzer reports and its semantic models
-- FUAM_Semantic_Model_Meta_Data_Analyzer_Report
-- FUAM_Semantic_Model_Meta_Data_Analyzer_SM
+
+## New features:
+
+### Reporting
+New SQL endpoint analyzer report helps you to deep-dive into historical query insights from a Warehouse or SQL analytics endpoint.
+
+The new report feature 'Analysis path' helps you to navigate through the report pages with a dedicated scenario.
 
 - FUAM_SQL_Endpoint_Analyzer_SM
 - FUAM_SQL_Endpoint_Analyzer_Report
+
+### Additional parsing of complex data types
+Based on https://github.com/GT-Analytics/fuam-basic/issues/21
+
+Added multiple tables to parse extra level for complex data types: 
+ - capacities_users
+ - tenant_settings_enabled_security_groups
+
+### New column in active_items table
+- Added a CreatorUserPrincipalName column to active items in order to identify owner of an item more efficiently
+
+-----------------------
+
+## Enhancements:
+
+### Redesigned deployment process
+With the new process, it is easier to deploy or update FUAM Basic. Please download the newest deployment notebook before deployment/update.
+
+### Enhanced Azure Key Vault parameters
+Based on the suggestion from https://github.com/GT-Analytics/fuam-basic/issues/22, now the main orchestration pipeline 'Load_Basic_Package_Sequentially_E2E' contains new parameters:
+- optional_keyvault_name [String]
+- optional_keyvault_sp_tenantId_secret_name [String]
+- optional_keyvault_sp_clientId_secret_name [String]
+- optional_keyvault_sp_secret_secret_name [String]
+
+### Redesigned and renamed engine level analyzer reports and its semantic models
+
+The report have been re-designed and support now the 'Analysis path' feature.
+
+- FUAM_Semantic_Model_Meta_Data_Analyzer_Report
+- FUAM_Semantic_Model_Meta_Data_Analyzer_SM
+
+Please delete the old reports:
+- FUAM_TMMDA_Report
+- FUAM_TMMDA_SM
 
 ### Reporting 
 - Updated 'Home' report page
@@ -20,19 +56,12 @@ With the new process, it is easier to deploy or update FUAM Basic. Please downlo
 - Redesigned 'Refreshables' report page with bigger heatmap
 
 
-----------------------
-
-## New features:
-### Additional parsing of complex data types
-
-Added multiple tables to parse extra level for complex data types: 
- - capacities_users
- - tenant_settings_enabled_security_groups
-
-### New column in active_items table
-- Added a CreatorUserPrincipalName column to active items in order to identify owner of an item more efficiently
-
 -----------------------
+
+## Bug fixes:
+- Fixed issue https://github.com/GT-Analytics/fuam-basic/issues/18
+- Fixed issue https://github.com/GT-Analytics/fuam-basic/issues/17
+
 
 ## Important
 
