@@ -10,9 +10,12 @@ With the new process, it is easier to deploy or update FUAM Basic. Please downlo
 - FUAM_SQL_Endpoint_Analyzer_SM
 - FUAM_SQL_Endpoint_Analyzer_Report
 
-### Updated Home Report page
+### Reporting 
+- Updated Home Report page
+- Enhanced columns on filter pane
+- Visual fixes
+- Added description to each report page
 
-### Enhanced filter pane
 
 ----------------------
 
