@@ -1,12 +1,25 @@
 
 # Initial Deployment via Notebook | FUAM Basic
 
+
+# General
+
 This page describes how to set up GUAM Basic step by step via Notebook.
 
 The deployment of FUAM Basic can be done with very little effort, since we tried to automize as much as possible. 
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_cover.png)
 
+## Prerequisites
+- A user account with permanent **Fabric Administrator** Entra rights
+- Ability to **create** a **Service Principal** on your tenant
+- Ability to **create** a **Workspace** on your tenant
+- Power BI or Fabric capacity
+- Enabled admin setting '**Users can create Fabric items**' for FUAM workspace admin(s)
+- Optional: Ability to access an Azure Key Vault on your tenant
+
 --------------
+
+# Deployment process
 
 The following steps need to be done:
 
@@ -124,7 +137,7 @@ Your FUAM Basic solution is ready to use.
 
 ---------------
 
-## Other helpful resource:
+# Other helpful resource:
 - [FUAM wiki](https://github.com/GT-Analytics/fuam-basic/wiki)
 - [Lakehouse architecture](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture:-Lakehouse)
 - [Watch 'Introduction | FUAM Basic'](https://www.youtube.com/watch?v=Ai71Xzr_2Ds)
