@@ -3,12 +3,11 @@
 This page describes how to upgrade FUAM to the latest version. 
 
 
-### BEFORE YOU UPGRADE:
-This upgrade will overwrite all the items, which have been delivered by FUAM Basic based on the Item name.
+> **Important:** This upgrade will overwrite all the items, which have been delivered by FUAM Basic based on the Item name.
 
-- In case you, made custom changes in the pipelines, notebooks, semantic models, reports, please **make a save copy of these** or **rename your customized items**
+> In case you, made custom changes in the pipelines, notebooks, semantic models, reports, please **make a save copy of these** or **rename your customized items**
 
-- Please follow the steps and make sure that you backup your workspace items (e.g. with git) before an upgrade
+> Please follow the steps and make sure that you backup your workspace items (e.g. with git) before an upgrade
 
 # Upgrade Gen2
 
