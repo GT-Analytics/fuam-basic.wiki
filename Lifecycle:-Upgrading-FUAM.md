@@ -16,7 +16,8 @@ We have redesigned and automatized the upgrade process of FUAM.
 
 > **Info:** FUAM_Config_Lakehouse is still alive, but you don't need to download the json file any more.
 
-## Steps:
+## Steps
+
 1. Delete the old Deployment notebook from your workspace
 2. Download the [Deploy_FUAM_Basic_Gen2.ipynb](https://github.com/GT-Analytics/fuam-basic/tree/main/start/Deploy_FUAM_Basic_Gen2.ipynb) locally to you computer
 3. Import the recently downloaded **Deploy_FUAM_Basic_Gen2.ipynb** Notebook into your FUAM workspace
