@@ -11,7 +11,7 @@
 
 [Initial Deployment](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Initial-Deployment)
 
-[Upgrading FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Upgrading-FUAM)
+[Upgrade](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Upgrading-FUAM)
 
 ## Architecture
 [Overall Architecture of FUAM Basic](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture)
@@ -36,4 +36,4 @@ Engine level:
 
 
 ## Remarks
-[Remarks & Limitations](https://github.com/GT-Analytics/fuam-basic/wiki/Remarks)
+[Remarks & Limitations](https://github.com/GT-Analytics/fuam-basic/wiki/Remarks-to-FUAM)
