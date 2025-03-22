@@ -22,7 +22,6 @@ FUAM is designed with a 'minimalistic' but modular approach. FUAM aims to have a
 
 FUAM is built with a modular approach. Each module contains the end-to-end data ingestion logic (from source to lakehouse table). Every module is orchestrated in a main orchestration pipeline (see more later), which makes scheduling much easier.
 
-
 |Module| Description | Item name| Populated tables in FUAM_Lakehouse |
 |--|--|--|--|
 |Capacities|Collects capacities and its properties.|Load_Capacities_E2E|capacities, capacity_users|
@@ -35,3 +34,82 @@ FUAM is built with a modular approach. Each module contains the end-to-end data 
 |Delegated Tenant Setting Overrides|Takes snapshots of current delegated capacity tenant setting overrides.|Load_Delegated_Tenant_Settings_Overrides_E2E|delegated_tenant_settings_overrides|
 |Git Connections|Collects current configured git connections to workspaces.|Load_Git_Connections_E2E|git_connections|
 |Calendar|The calendar generates rows (one row = one day) in the delta table. This is required to run this pipeline every day, since the table contains time intelligence helper columns like 'IsInLast14days', which are used later in the semantic model |Generate_Calendar_Table (Notebook)|calendar|
+
+
+# Units (Notebooks)
+
+FUAM uses Spark Notebooks to load, transform, write, merge data. 
+Each module contains its own Notebook, which are typically using inbound parameters.
+
+> **Important to know**: Notebooks will be executed with the Notebook owner identity in FUAM. In Pipeline the user, who deployed the solution should be the same with the user, who is scheduling the pipeline
+
+
+# Semantic Model
+
+**General**
+
+The main semantic model of FUAM Basic is the **FUAM_Basic_PBI_Overview_SM**.
+This contains all the business logic on top of the gold layer (FUAM_Lakehouse delta tables).
+
+
+**Data model**
+
+The main point-of-view of the data model is **time-based**. Whenever possible, a table is connected via relationship to the calendar table.
+This structure covers lot of different analytical scenarios. 
+
+Reconstruction of the data lineage between items or chained-data structures are **not** in the scope of this semantic model. How to can extend FUAM is described later.
+
+
+**Connectivity mode**
+
+In default the **FUAM_Basic_PBI_Overview_SM** semantic model is connected via **DirectLake only** mode to the Lakehouse.
+
+> **Info:** There is an other point-of-view of the data model which is coming on the next releases.
+
+
+**Measure structure**
+
+The home table of every measure is the "Metrics" placeholder table. The measure groups can almost 1-to-1 mapped to the FUAM modules, which are described above.
+
+On top of the time based tables like 'activities' or 'tenant_settings', there are two kind of measures: 
+- Basic measures (like sum, avg, median)
+- Time intelligence measures
+
+Most of the time intelligence measures utilizing the advantages of the pre-calculated time intelligence columns within the 'calender' Lakehouse table
+
+
+# Reports
+
+FUAM Basic provides one central Power BI report **FUAM_Basic_Overview_Report**.
+
+**Filters**
+
+By following the best practices the report pages tries to avoid slicers on the report pages.
+Each report page has its own filter pane column definition to help users focus on the most important information.
+
+
+![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_6_1.png)
+
+
+# Extendibility
+
+Since the FUAM deployment notebook overwrites the items by the next run or in case an update, we **recommend** to create your own custom workspace to build on top of FUAM additional modules, semantic models, reports etc.
+
+> **Important:** We can't guarantee that items or data structure will change in the future.
+
+
+In case of implementing your custom requirements, we recommend to follow this steps:
+
+1. Create a new workspace
+2. Create a new Lakehouse
+3. Shortcut the tables, files from FUAM_Lakehouse to your own lakehouse
+4. Build your own items and logic
+
+
+Cloning semantic model from FUAM:
+
+4. Use **semantic-link-lab** to clone and rebind the semantic model to your custom lakehouse
+
+Cloning reports from FUAM:
+
+5. Use **semantic-link-lab** to clone and rebind the report to your custom semantic model
