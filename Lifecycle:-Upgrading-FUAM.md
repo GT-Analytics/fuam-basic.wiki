@@ -9,7 +9,7 @@ This page describes how to upgrade FUAM to the latest version.
 
 > Please follow the steps and make sure that you backup your workspace items (e.g. with git) before an upgrade
 
-# Upgrade Gen2
+# Upgrade process (Gen2)
 
 We have redesigned and automatized the upgrade process of FUAM. 
 
