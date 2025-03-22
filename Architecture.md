@@ -1,5 +1,3 @@
-# FUAM Basic | Architecture
-
 # General
 
 The architecture of FUAM is built on **Fabric items** like Pipelines, Notebooks, Lakehouses, Semantic models and Power BI reports.
