@@ -1,7 +1,3 @@
-
-#  FUAM Basic | Initial Deployment via Notebook
-
-
 # General
 
 This page describes how to set up GUAM Basic step by step via Notebook.
