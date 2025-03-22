@@ -34,5 +34,5 @@ We have redesigned and automatized the upgrade process of FUAM.
 ---------------
 
 ## Congratulations! 
-You are using the latest and greatest version of FUAM Basic
+You are using the latest and greatest version of FUAM Basic.
 
