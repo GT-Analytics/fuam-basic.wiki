@@ -14,9 +14,7 @@
 [Upgrading FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/Lifecycle:-Upgrading-FUAM)
 
 ## Architecture
-[Architecture Overview](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture)
-
-[FUAM Lakehouse](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture:-Lakehouse)
+[Overall Architecture of FUAM Basic](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture)
 
 ## Main Reports
 [FUAM Reports](https://github.com/GT-Analytics/fuam-basic/tree/main?tab=readme-ov-file#fuam-reporting)
