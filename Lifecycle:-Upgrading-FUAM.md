@@ -30,5 +30,9 @@ We have redesigned and automatized the upgrade process of FUAM.
 
 5. Run or schedule the Pipeline if needed
 
-6. Congratulations! You are using the latest and greatest version of FUAM Basic
+
+---------------
+
+## Congratulations! 
+You are using the latest and greatest version of FUAM Basic
 
