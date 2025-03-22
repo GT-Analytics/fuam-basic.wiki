@@ -63,11 +63,15 @@ Please delete the old reports:
 - Fixed issue https://github.com/GT-Analytics/fuam-basic/issues/17
 
 
-## Important
+## Deprecations
 
+### Report deprecations
 The following reports are deprecated:
 - FUAM_Capacity_Refreshables_Report
 - FUAM_Activities_Report
 
-**Please use the FUAM_Basic_Overview_Report instead**
+Please use the FUAM_Basic_Overview_Report instead.
+
+### Other item  deprecations
+FUAM_Environment is not needed any more. In case of update, please delete this item from your workspace.
 
