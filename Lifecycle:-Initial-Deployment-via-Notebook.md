@@ -100,7 +100,7 @@ The Pipeline has different parameters, which are controlling the data load flow:
 
 - Run the Pipeline once
 
-    ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_3_2.png)
+    ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_5_1.png)
 
 > **Error handling:**
 
