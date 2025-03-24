@@ -44,6 +44,11 @@ We have redesigned and automatized the upgrade process of FUAM.
 
 > Set the 'activity_days_in_scope' to 28, whenever the 'Load_Activities' pipeline got an error
 
+
+6. Refresh the semantic model
+> **Error handling:** 
+
+> In case of errors like 'Visual can't be rendered', please visit the [Remarks to FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/Remarks-to-FUAM) wiki page.
 ---------------
 
 ## Congratulations! 
