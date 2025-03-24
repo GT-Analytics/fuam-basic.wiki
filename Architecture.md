@@ -91,7 +91,7 @@ Each report page has its own filter pane column definition to help users focus o
 ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_6_1.png)
 
 
-# Extendibility
+# Extensibility
 
 Since the FUAM deployment notebook overwrites the items by the next run or in case an update, we **recommend** to create your own custom workspace to build on top of FUAM additional modules, semantic models, reports etc.
 
