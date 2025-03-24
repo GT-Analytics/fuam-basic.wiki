@@ -1,6 +1,6 @@
 # General
 
-This page describes how to set up GUAM Basic step by step via Notebook.
+This page describes how to set up FUAM Basic step by step via Notebook.
 
 The deployment of FUAM Basic can be done with very little effort, since we tried to automize as much as possible. 
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_cover.png)
