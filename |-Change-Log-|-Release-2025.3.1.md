@@ -54,6 +54,7 @@ Please delete the old reports:
 - Enhanced 'Report Usage' report page
 - Added user type mapping to visual on 'Users' report page
 - Redesigned 'Refreshables' report page with bigger heatmap
+- Added 'Activity Explorer' report page to find raw level activity logs
 
 
 -----------------------
