@@ -1,6 +1,6 @@
 
 ### Important to know
-- There is a maximum of 500 requests a 100 workspaces possible through the scanner API [learn.microsoft.com](https://learn.microsoft.com/en-us/rest/api/power-bi/admin/workspace-info-post-workspace-info#limitations). If you have more than 50.000 workspaces in your organisation, which are attached to a capacity, the pipeline must wait one hour for the next Scanner API call. This might lead to a longer Pipeline run.
+- There is a maximum of 500 requests a 100 workspaces possible through the scanner API ([learn.microsoft.com](https://learn.microsoft.com/en-us/rest/api/power-bi/admin/workspace-info-post-workspace-info#limitations)). If you have more than 50.000 workspaces in your organisation, which are attached to a capacity, the pipeline must wait one hour for the next Scanner API call. This might lead to a longer Pipeline run.
 
 - There can be errors in case specific item types have not been created on the tenant, yet. We tried to reduce these kind of errors, by catching this kind of errors, but on relatively empty tenants this could still effect the execution
 
