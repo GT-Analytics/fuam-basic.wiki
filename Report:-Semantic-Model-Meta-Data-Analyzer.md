@@ -1,4 +1,4 @@
-# Tabular Model Meta Data Analyzer (TMMDA)
+# Semantic Model Meta Data Analyzer
 
 It is an **Engine Level Analyzer** Report module within FUAM and provides advanced analytical possibilities to a given semantic model.
 ![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/tmmda_assets/TMMDA_cover.png)
