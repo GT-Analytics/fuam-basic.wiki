@@ -34,6 +34,15 @@ We have redesigned and automatized the upgrade process of FUAM.
 
 5. Run or schedule the Pipeline if needed
 
+> **Error handling:**
+
+> Make sure that you are signed-in with a User, which has 'Fabric Administrator' rights on the tenant
+
+> Make sure that the SP has granted access for the two tenant settings: 'Service Principals can use Fabric APIs' and 'Service Principals can access read-only admin APIs'
+
+> Review the credentials of the connections
+
+> Set the 'activity_days_in_scope' to 28, whenever the 'Load_Activities' pipeline got an error
 
 ---------------
 
