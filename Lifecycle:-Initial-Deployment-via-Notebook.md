@@ -135,6 +135,6 @@ Your FUAM Basic solution is ready to use.
 
 # Other helpful resource
 - [FUAM wiki](https://github.com/GT-Analytics/fuam-basic/wiki)
-- [Lakehouse architecture](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture)
+- [Learn more about FUAM's architecture](https://github.com/GT-Analytics/fuam-basic/wiki/Architecture)
 - [Watch 'Introduction to FUAM Basic'](https://www.youtube.com/watch?v=Ai71Xzr_2Ds)
 
