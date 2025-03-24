@@ -3,7 +3,7 @@
 This page describes how to set up FUAM Basic step by step via Notebook.
 
 The deployment of FUAM Basic can be done with very little effort, since we tried to automize as much as possible. 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_cover.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_cover.png)
 
 ## Prerequisites
 - A user account with permanent **Fabric Administrator** Entra rights
@@ -39,18 +39,18 @@ The following steps need to be done:
 ### 2.2 Create a Workspace
 
 - Create a new workspace "FUAM" (name can be changed), which is backed by a P or F-capacity
-- Download the [Workspace logo](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/icon_FUAM_workspace.png) 
+- Download the [Workspace logo](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/icon_FUAM_workspace.png) 
 - Add the logo to FUAM workspace
 
 ## 3. Import and Run Notebook
 
 - Import the recently downloaded **Deploy_FUAM_Basic_Gen2.ipynb** Notebook into your FUAM workspace
 
-    ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_3_1.png)
+    ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_3_1.png)
 
 - Run the Notebook
 
-    ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_3_2.png)
+    ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_3_2.png)
 
 > **Info:** The notebook will **automatically create** two new cloud connections (without credentials):
 
@@ -69,7 +69,7 @@ The following steps need to be done:
 - Navigate under Settings to 'Manage connections and gateways' in Fabric
 - Set the credentials of the connections with the recently created service principal information:
 
-     ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_4_1.png)
+     ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_4_1.png)
 
 > **Info:** These connections are used in FUAM pipelines to retrieve data from REST APIs. If the credentials are incorrect or the secret has expired, the pipeline will fail.
 
@@ -100,7 +100,7 @@ The Pipeline has different parameters, which are controlling the data load flow:
 
 - Run the Pipeline once
 
-    ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_3_2.png)
+    ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_3_2.png)
 
 > **Error handling:**
 
@@ -128,7 +128,7 @@ The Pipeline has different parameters, which are controlling the data load flow:
 - Search for the item 'FUAM_Basic_Overview_Report'
 - Open the **FUAM_Basic_Overview_Report** report
 - Feel free to explore the report pages
-   ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_6_1.png)
+   ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_6_1.png)
 
 
 > **Error handling:** In case of errors like 'Visual can't be rendered', please visit the [Remarks to FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/Remarks-to-FUAM) wiki page.
@@ -140,7 +140,7 @@ The Pipeline has different parameters, which are controlling the data load flow:
 - Open the **Load_Basic_Package_Sequentially_E2E** pipeline
 - Click on **Run** -> **Schedule**
 - Configure the schedule
-   ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_7_1.png)
+   ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_7_1.png)
 
 ---------------
 
