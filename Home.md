@@ -1,6 +1,6 @@
 
 <br> <p align="center">
-  <img height="165" src="https://github.com/GT-Analytics/fuam-basic/blob/main/assets/fuam_text_logo.png">
+  <img height="165" src="https://github.com/GT-Analytics/fuam-basic/blob/main/media/general/fuam_text_logo.png">
 </p>
 
 ## What is FUAM?
