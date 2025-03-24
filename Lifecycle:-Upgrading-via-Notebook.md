@@ -2,12 +2,16 @@
 
 This page describes how to upgrade FUAM to the latest version. 
 
+![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_upgrade_process_cover.png)
 
-> **Important:** This upgrade will overwrite all the items, which have been delivered by FUAM Basic based on the Item name.
 
-> In case you, made custom changes in the pipelines, notebooks, semantic models, reports, please **make a save copy of these** or **rename your customized items**
+**Important:** 
 
-> Please follow the steps and make sure that you backup your workspace items (e.g. with git) before an upgrade
+- This upgrade will overwrite all the items, which have been delivered by FUAM Basic based on the Item name.
+
+- In case you, made custom changes in the pipelines, notebooks, semantic models, reports, please **make a save copy of these** or **rename your customized items**
+
+- Please follow the steps and make sure that you backup your workspace items (e.g. with git) before an upgrade
 
 # Upgrade process (Gen2)
 
