@@ -1,5 +1,9 @@
 # Release 2025.3.1 - FUAM Basic
 
+We have fixed and upgraded some parts within FUAM Basic ahead of our [session](https://www.fabricconf.com/#!/session/Deep%20Insights%20in%20Your%20Microsoft%20Fabric%20Landscape%20with%20FUAM/7323) at FabCon 2025.
+
+🎉 We'll be making huge announcements about FUAM at FabCon. Stay tuned for updates. 🎉
+
 
 ## New features:
 
