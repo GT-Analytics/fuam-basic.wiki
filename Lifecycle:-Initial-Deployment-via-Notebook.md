@@ -102,7 +102,17 @@ The Pipeline has different parameters, which are controlling the data load flow:
 
     ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_3_2.png)
 
-> **Error handling:** In case of an error, please visit the [Remarks to FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/Remarks-to-FUAM) wiki page.
+> **Error handling:**
+
+> Make sure that you are signed-in with a User, which has 'Fabric Administrator' rights on the tenant
+
+> Make sure that the SP has granted access for the two tenant settings: 'Service Principals can use Fabric APIs' and 'Service Principals can access read-only admin APIs'
+
+> Review the credentials of the connections
+
+> Set the 'activity_days_in_scope' to 28, whenever the 'Load_Activities' pipeline got an error
+
+> Or visit the [Remarks to FUAM](https://github.com/GT-Analytics/fuam-basic/wiki/Remarks-to-FUAM) wiki page.
 
 
 
