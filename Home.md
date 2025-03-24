@@ -30,9 +30,9 @@ Workspace level:
 - [Workspace Monitoring (not included in FUAM)](https://github.com/microsoft/fabric-toolbox/tree/main/monitoring/workspace-monitoring-dashboards)
 
 Engine level:
-- [TMMDA - Semantic Model Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-TMMDA-for-FUAM)
+- [Semantic Model Meta Data Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-Semantic-Model-Meta-Data-Analyzer)
 
-- [FUAM SQL Analytics Endpoint Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-SQL-Endpoint-Monitoring)
+- [FUAM SQL Endpoint Analyzer](https://github.com/GT-Analytics/fuam-basic/wiki/Report:-SQL-Endpoint-Analyzer)
 
 
 ## Remarks
