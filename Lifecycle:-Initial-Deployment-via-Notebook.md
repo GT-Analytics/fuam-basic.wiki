@@ -15,7 +15,7 @@ The deployment of FUAM Basic can be done with very little effort, since we tried
 
 --------------
 
-# Deployment process
+# Deployment process (Gen2)
 
 The following steps need to be done:
 
