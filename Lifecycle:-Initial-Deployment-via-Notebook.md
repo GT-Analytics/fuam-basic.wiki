@@ -67,7 +67,7 @@ The following steps need to be done:
 ## 4. Add credentials to connections
 
 - Navigate under Settings to 'Manage connections and gateways' in Fabric
-- Set the credentials of your recently created service principal
+- Set the credentials of the connections with the recently created service principal information:
 
      ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_4_1.png)
 
