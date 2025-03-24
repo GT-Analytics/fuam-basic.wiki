@@ -2,7 +2,7 @@
 
 This page describes how to upgrade FUAM to the latest version. 
 
-![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_upgrade_process_cover.png)
+![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_upgrade_process_cover.png)
 
 
 **Important:** 
@@ -25,11 +25,11 @@ We have redesigned and automatized the upgrade process of FUAM.
 2. Download the [Deploy_FUAM_Basic_Gen2.ipynb](https://github.com/GT-Analytics/fuam-basic/tree/main/start/Deploy_FUAM_Basic_Gen2.ipynb) locally to you computer
 3. Import the recently downloaded **Deploy_FUAM_Basic_Gen2.ipynb** Notebook into your FUAM workspace
 
-    ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_3_1.png)
+    ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_3_1.png)
 
 4. Run the Notebook
 
-    ![](https://github.com/GT-Analytics/fuam-basic/blob/dev-2025.3.1/media/wiki_deployment/FUAM_basic_deployment_process_3_2.png)
+    ![](https://github.com/GT-Analytics/fuam-basic/blob/main/media/wiki_deployment/FUAM_basic_deployment_process_3_2.png)
 
 
 5. Run or schedule the Pipeline if needed
