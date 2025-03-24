@@ -108,6 +108,12 @@ The Pipeline has different parameters, which are controlling the data load flow:
 
 ## 6. Open FUAM Report
 
+### 6.1 Refresh semantic model
+- Navigate to your FUAM Workspace
+- Search for the item 'FUAM_Basic_PBI_Overview_SM'
+- Click on 'Refresh' semantic model
+
+### 6.2 Open PBI report
 - Navigate to your FUAM Workspace
 - Search for the item 'FUAM_Basic_Overview_Report'
 - Open the **FUAM_Basic_Overview_Report** report
