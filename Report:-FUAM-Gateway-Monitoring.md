@@ -23,19 +23,19 @@ This report focuses on those two type of requests, but also extracts System Coun
 
 ### Report screenshot
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_1.png)
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_2.png)
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_3.png)
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_4.png)
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_5.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_1.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_2.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_3.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_4.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_5.png)
 
 #### Query diagnostic
 The query diagnostic drillthrough page provides deep insights about the lifecycle of a 'Request'. 
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_6.png)
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_7.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_6.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_7.png)
 
 
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_8.png)
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_9.png)
-![image](https://github.com/GT-Analytics/fuam-basic/blob/main/assets/gateway_monitoring_assets/gwm_screenshot_10.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_8.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_9.png)
+![image](https://github.com/GT-Analytics/fuam-basic/blob/main/media/gateway_monitoring_assets/gwm_screenshot_10.png)
